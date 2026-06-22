@@ -164,13 +164,13 @@ The analysis includes:
 ### Freight Cost Prediction
 
 <p align="center">
-  <img src="images/freight_cost_prediction.png" width="900">
+  <img src="images/Freight cost prediction.png" width="900">
 </p>
 
 ### Invoice Risk Flagging
 
 <p align="center">
-  <img src="images/invoice_risk_flag.png" width="900">
+  <img src="images/invoice risk flag.png" width="900">
 </p>
 
 ---
