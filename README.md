@@ -1,7 +1,6 @@
-````markdown
 # Vendor Invoice Intelligence System using Python and Machine Learning
 
-Predicting freight costs and automatically flagging risky invoices to improve financial control and procurement efficiency using Python, Scikit-Learn, SQLite, and Streamlit.
+Predicting freight costs and automatically flagging risky invoices to improve financial control and procurement efficiency using Python, SQLite, Scikit-Learn, and Streamlit.
 
 ## 📑 Table of Contents
 
@@ -14,14 +13,16 @@ Predicting freight costs and automatically flagging risky invoices to improve fi
 - [🖥️ Application Screenshots](#️-application-screenshots)
 - [🚀 How to Run](#-how-to-run)
 - [📁 Outputs](#-outputs)
-- [📈 Business Impact](#-business-impact)
+- [📌 Business Impact](#-business-impact)
 - [📬 Contact](#-contact)
 
 ---
 
 ## 📌 Overview
 
-This project is an end-to-end machine learning solution developed to support finance and procurement teams. It predicts expected freight costs and identifies high-risk invoices requiring manual review.
+This project is an end-to-end machine learning solution designed to support finance and procurement teams. It predicts freight costs and automatically identifies high-risk invoices that may require manual review.
+
+The project includes data preprocessing, exploratory data analysis, statistical testing, machine learning model development, and deployment through a Streamlit web application.
 
 ---
 
@@ -71,13 +72,12 @@ Machine-Learning-Project/
 
 ## 🛠️ Tech Stack
 
-<details>
-<summary><b>Click to expand</b></summary>
-
 ### Programming
+
 - Python
 
 ### Libraries
+
 - Pandas
 - NumPy
 - Scikit-Learn
@@ -87,79 +87,75 @@ Machine-Learning-Project/
 - Joblib
 
 ### Database
+
 - SQLite
 - SQL
 
 ### Deployment
+
 - Streamlit
 
 ### Environment
-- Jupyter Notebook
 
-</details>
+- Jupyter Notebook
 
 ---
 
 ## 💡 Key Features
 
-<details>
-<summary><b>View Features</b></summary>
-
 - Automated freight cost prediction.
 - Invoice risk classification.
-- Feature engineering and preprocessing.
+- Data cleaning and preprocessing.
+- Feature engineering.
 - Exploratory Data Analysis (EDA).
-- Statistical analysis using t-tests.
-- Streamlit dashboard deployment.
+- Statistical analysis using hypothesis testing.
+- Model evaluation and comparison.
+- Streamlit web application deployment.
 - End-to-end machine learning pipeline.
-
-</details>
 
 ---
 
 ## 📊 Exploratory Data Analysis
 
-<details>
-<summary><b>View EDA Components</b></summary>
+The analysis includes:
 
-- Distribution of invoice amounts.
-- Freight cost analysis.
-- Correlation analysis.
+- Distribution analysis of invoice amounts.
+- Freight cost and quantity relationship.
+- Correlation analysis among features.
 - Outlier detection.
 - Delay pattern analysis.
 - Statistical comparison between flagged and normal invoices.
-
-</details>
+- Feature significance analysis using t-tests.
 
 ---
 
 ## 🤖 Machine Learning Models
 
-<details>
-<summary><b>View Models</b></summary>
+### Classification (Invoice Risk Flagging)
 
-### Classification
 - Logistic Regression
 - Decision Tree Classifier
-- Random Forest Classifier ⭐
+- Random Forest Classifier
 
-### Regression
+### Regression (Freight Cost Prediction)
+
 - Random Forest Regressor
 
-### Metrics
+### Evaluation Metrics
 
-#### Classification
+#### Classification Metrics
+
 - Accuracy
 - Precision
 - Recall
-- F1 Score
+- F1-Score
+- Confusion Matrix
 
-#### Regression
+#### Regression Metrics
+
 - R² Score
-- MAE
-- RMSE
-
-</details>
+- Mean Absolute Error (MAE)
+- Root Mean Squared Error (RMSE)
 
 ---
 
@@ -168,48 +164,43 @@ Machine-Learning-Project/
 ### Freight Cost Prediction
 
 <p align="center">
-  <img src="images/freight_cost_prediction.png" width="850">
+  <img src="images/freight_cost_prediction.png" width="900">
 </p>
 
 ### Invoice Risk Flagging
 
 <p align="center">
-  <img src="images/invoice_risk_flag.png" width="850">
+  <img src="images/invoice_risk_flag.png" width="900">
 </p>
 
 ---
 
 ## 🚀 How to Run
 
-<details>
-<summary><b>Setup Instructions</b></summary>
-
-### Clone Repository
+### 1. Clone Repository
 
 ```bash
 git clone https://github.com/ronakhussain/invoice-risk-flagging-and-cost-prediction.git
 ```
 
-### Install Dependencies
+### 2. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Train Models
+### 3. Train Models
 
 ```bash
 python invoice_flagging/train.py
 python freight_cost_prediction/train.py
 ```
 
-### Launch Application
+### 4. Run Streamlit Application
 
 ```bash
 streamlit run app.py
 ```
-
-</details>
 
 ---
 
@@ -218,28 +209,31 @@ streamlit run app.py
 - ✅ Freight Cost Prediction Model
 - ✅ Invoice Risk Classification Model
 - ✅ Feature Engineered Dataset
-- ✅ EDA Report
+- ✅ Exploratory Data Analysis
 - ✅ Statistical Analysis
 - ✅ Streamlit Dashboard
+- ✅ Automated Invoice Decision Support System
 
 ---
 
-## 📈 Business Impact
+## 📌 Business Impact
 
-- Reduced financial leakage.
-- Improved freight cost estimation.
-- Automated invoice anomaly detection.
-- Reduced manual workload.
-- Better procurement decisions.
+- Reduces financial leakage in vendor payments.
+- Improves freight cost estimation accuracy.
+- Detects abnormal invoices automatically.
+- Reduces manual workload in finance operations.
+- Improves procurement decision-making.
+- Enhances operational efficiency.
 
 ---
 
 ## 📬 Contact
 
+For queries, suggestions, or collaboration, feel free to connect:
+
+- **LinkedIn:** [linkedin.com/in/ironak1010](https://www.linkedin.com/in/ironak1010)
 - **GitHub:** [ronakhussain](https://github.com/ronakhussain)
-- **LinkedIn:** [ironak1010](https://www.linkedin.com/in/ironak1010)
 
 ---
 
-⭐ **If you found this project useful, consider giving it a star!**
-````
+⭐ If you found this project useful, consider giving it a star!
